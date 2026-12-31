@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dark Broadcast (@Dark_Broadcast)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #090b10;
+      color: #e8ecf4;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 680px;
+      width: 100%;
+      background: #10141d;
+      border: 1px solid #1f2636;
+      border-radius: 16px;
+      padding: 40px 36px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.6);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #ff5b57;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ff3b30;
+      box-shadow: 0 0 12px #ff3b30;
+    }
+    h1 { font-size: 36px; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .handle { color: #8c99b2; font-size: 16px; margin-bottom: 24px; }
+    p { line-height: 1.65; color: #c7d0e0; margin-bottom: 18px; font-size: 15px; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid #1f2636;
+    }
+    a {
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: opacity 0.15s ease;
+    }
+    a:hover { opacity: 0.85; }
+    .primary { background: #ff3b30; color: #fff; }
+    .secondary { background: #1a2130; color: #e8ecf4; border: 1px solid #2b354b; }
+    footer { margin-top: 24px; font-size: 12px; color: #67748e; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge"><span class="dot"></span>On Air</div>
+    <h1>Dark Broadcast</h1>
+    <div class="handle">@Dark_Broadcast</div>
+    <p>
+      Dark Broadcast is an independent digital media project producing vertical short-form survival,
+      thriller, and speculative disaster series for TikTok and Instagram Reels.
+    </p>
+    <p>
+      The accompanying publishing utility connects exclusively to the creator's own authorized accounts
+      via official platform APIs (TikTok Content Posting API and Instagram Graph API) to schedule and
+      upload finished video episodes, covers, and captions.
+    </p>
+    <div class="links">
+      <a class="primary" href="https://www.tiktok.com/@Dark_Broadcast" target="_blank" rel="noopener">TikTok @Dark_Broadcast</a>
+      <a class="secondary" href="terms.html">Terms of Service</a>
+      <a class="secondary" href="privacy.html">Privacy Policy</a>
+    </div>
+    <footer>&copy; 2026 Dark Broadcast &middot; Contact: github.com/slavakust</footer>
+  </main>
+</body>
+</html>
