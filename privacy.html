@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Dark Broadcast</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #090b10;
+      color: #e8ecf4;
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      background: #10141d;
+      border: 1px solid #1f2636;
+      border-radius: 16px;
+      padding: 36px;
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    .meta { color: #8c99b2; font-size: 13px; margin-bottom: 26px; }
+    h2 { font-size: 18px; margin: 24px 0 8px; color: #fff; }
+    p, li { color: #c7d0e0; font-size: 15px; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    a { color: #ff6b63; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .back { display: inline-block; margin-top: 24px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Dark Broadcast (@Dark_Broadcast) &middot; Effective Date: December 31, 2026</div>
+
+    <h2>1. Overview</h2>
+    <p>
+      Dark Broadcast respects user privacy. The Dark Broadcast publishing utility is operated locally
+      by the account owner strictly to publish original video episodes to authorized TikTok and
+      Instagram accounts via official OAuth 2.0 APIs.
+    </p>
+
+    <h2>2. Data We Access</h2>
+    <p>Depending on the permissions explicitly granted during OAuth authorization, the App requests only:</p>
+    <ul>
+      <li><code>user.info.basic</code> — basic profile identifier and display name to confirm the connected account.</li>
+      <li><code>video.upload</code> and <code>video.publish</code> — permission to upload and publish the creator's own videos.</li>
+      <li>Temporary OAuth access and refresh tokens issued by TikTok or Meta.</li>
+    </ul>
+
+    <h2>3. How Data Is Stored &amp; Used</h2>
+    <ul>
+      <li>All OAuth tokens and publishing queues are stored <strong>locally on the creator's computer</strong>.</li>
+      <li>Data is used exclusively to authenticate official API upload requests for the creator's own content.</li>
+      <li>We do <strong>not</strong> sell, rent, trade, or share any personal data or tokens with third parties.</li>
+      <li>We do <strong>not</strong> collect analytics, cookies, or personal information from viewers visiting this website.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      You may revoke access at any time from your TikTok app settings (<strong>Security &amp; Permissions &rarr;
+      Manage app permissions</strong>) or Meta/Instagram settings. Deleting the local
+      <code>publisher/accounts.json</code> file immediately removes all stored OAuth tokens.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>
+      For privacy questions or deletion requests, reach out via GitHub at
+      <a href="https://github.com/slavakust" target="_blank" rel="noopener">github.com/slavakust</a>.
+    </p>
+
+    <a class="back" href="index.html">&larr; Back to Dark Broadcast</a>
+  </main>
+</body>
+</html>
